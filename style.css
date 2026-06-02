@@ -1,0 +1,172 @@
+/* Google Fonts Import for Red Hat Display */
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap');
+
+/* --- Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Red Hat Display', sans-serif;
+  min-height: 100vh;
+  background-color: #e0e8ff;
+  /* Applies the desktop background pattern smoothly */
+  background-image: url('images/pattern-background-desktop.svg');
+  background-repeat: repeat-x;
+  background-size: contain;
+  
+  /* Centers the card perfectly in the middle of the viewport */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* --- Card Container --- */
+.card-container {
+  background-color: #ffffff;
+  max-width: 450px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden; /* Keeps the top image corners rounded */
+  box-shadow: 0px 20px 40px rgba(56, 41, 224, 0.15);
+  margin-bottom: 20px; /* Space above footer */
+}
+
+.hero-img {
+  width: 100%;
+  display: block;
+}
+
+/* --- Card Body Content --- */
+.card-content {
+  padding: 40px;
+  text-align: center;
+}
+
+.card-content h1 {
+  color: #1f2f56;
+  font-size: 1.75rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.card-content .description {
+  color: #7280a7;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* --- Plan Box (Flexbox Row) --- */
+.plan-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f5f7ff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.plan-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.plan-info h2 {
+  color: #1f2f56;
+  font-size: 1rem;
+  font-weight: 900;
+  text-align: left;
+}
+
+.plan-info p {
+  color: #7280a7;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.change-link {
+  color: #3829e0;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: underline;
+}
+
+.change-link:hover {
+  text-decoration: none;
+  color: #766cf1;
+}
+
+/* --- Interactive Buttons --- */
+button {
+  width: 100%;
+  border: none;
+  font-family: inherit;
+  font-weight: 900;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #3829e0;
+  color: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 15px 20px rgba(56, 41, 224, 0.25);
+  margin-bottom: 20px;
+}
+
+.btn-primary:hover {
+  background-color: #766cf1;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #7280a7;
+  padding: 10px;
+}
+
+.btn-secondary:hover {
+  color: #1f2f56;
+}
+
+/* --- Footer --- */
+.attribution { 
+  font-size: 0.75rem; 
+  text-align: center; 
+  color: #7280a7;
+}
+
+.attribution a { 
+  color: #3829e0; 
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* --- Responsive Media Query for Mobile Devices --- */
+@media (max-width: 375px) {
+  body {
+    /* Swaps the background wave to the mobile version */
+    background-image: url('images/pattern-background-mobile.svg');
+    padding: 15px; /* Leaves a tiny breathing room around the edges */
+  }
+
+  .card-content {
+    padding: 32px 24px; /* Reduces inner padding so text doesn't feel cramped */
+  }
+
+  .card-content h1 {
+    font-size: 1.5rem; /* Slightly smaller heading for small screens */
+  }
+
+  .plan-box {
+    padding: 16px; /* Slightly tighter layout for the plan row */
+  }
+}
